@@ -216,3 +216,7 @@ MIGRATION.md            one-time cutover: Tailscale Funnel -> Cloudflare + TOTP
 ```
 
 </details>
+
+## License
+
+[MIT](LICENSE).
